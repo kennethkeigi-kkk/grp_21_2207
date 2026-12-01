@@ -1,13 +1,52 @@
-Dim intPropertyId As Integer = 101
-Dim strLocation As String = "Nyeri"
-Dim intBedrooms As Integer = 3
-Dim decRent As Decimal = 25000D
-Dim blnAvailable As Boolean = True
+'Property Listings
+Dim intPropertyId As Integer
+Dim strLocation As String
+Dim intBedrooms As Integer
+Dim decRent As Decimal
+Dim blnAvailable As Boolean
 
-' ---------- Viewings ----------
-Dim intViewingId As Integer = 1
-Dim intPropertyId As Integer = 101
-Dim strVisitorName As String = "Jane Wanjiru"
-Dim strVisitorPhone As String = "0712345678"
-Dim dtmViewingDate As Date = #12/10/2026 10:00:00 AM#
-Dim blnAttended As Boolean = False
+'Viewings
+Dim intViewingId As Integer
+Dim intViewingPropertyId As Integer
+Dim strVisitorName As String
+Dim strVisitorPhone As String
+Dim dtmViewingDate As Date
+Dim blnAttended As Boolean
+
+'Tenants
+Dim intTenantId As Integer
+Dim strTenantName As String
+Dim strTenantPhone As String
+Dim strTenantIdNumber As String
+Dim strTenantEmail As String
+
+'Leases
+Dim intLeaseId As Integer
+Dim intLeasePropertyId As Integer
+Dim intLeaseTenantId As Integer
+Dim dtmLeaseStart As Date
+Dim dtmLeaseEnd As Date
+Dim decMonthlyRent As Decimal
+Dim decDeposit As Decimal
+Dim strLeaseStatus As String        ' Active / Expired / Terminated
+
+'Rent Payments
+Dim intPaymentId As Integer
+Dim intPaymentLeaseId As Integer
+Dim decAmountPaid As Decimal
+Dim dtmPaymentDate As Date
+Dim strPaymentMethod As String      ' M-Pesa / Cash / Bank
+Dim strReferenceNo As String
+Dim blnPaymentConfirmed As Boolean
+Dim decBalance As Decimal
+
+'Maintenance Requests
+Dim intRequestId As Integer
+Dim intRequestPropertyId As Integer
+Dim intRequestTenantId As Integer
+Dim strIssueDescription As String
+Dim strPriority As String           ' Low / Medium / High
+Dim dtmRequestDate As Date
+Dim strRequestStatus As String      ' Pending / In Progress / Completed
+Dim dtmCompletedDate As Date
+Dim decRepairCost As Decimal
