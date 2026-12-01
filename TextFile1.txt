@@ -1,0 +1,13 @@
+Dim intPropertyId As Integer = 101
+Dim strLocation As String = "Nyeri"
+Dim intBedrooms As Integer = 3
+Dim decRent As Decimal = 25000D
+Dim blnAvailable As Boolean = True
+
+' ---------- Viewings ----------
+Dim intViewingId As Integer = 1
+Dim intPropertyId As Integer = 101
+Dim strVisitorName As String = "Jane Wanjiru"
+Dim strVisitorPhone As String = "0712345678"
+Dim dtmViewingDate As Date = #12/10/2026 10:00:00 AM#
+Dim blnAttended As Boolean = False
