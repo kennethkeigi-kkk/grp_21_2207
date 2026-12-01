@@ -1,4 +1,14 @@
 
+'Maintenance Requests
+Dim intRequestId As Integer
+Dim intRequestPropertyId As Integer
+Dim intRequestTenantId As Integer
+Dim strIssueDescription As String
+Dim strPriority As String           ' Low / Medium / High
+Dim dtmRequestDate As Date
+Dim strRequestStatus As String      ' Pending / In Progress / Completed
+Dim dtmCompletedDate As Date
+Dim decRepairCost As Decimal
 Dim propertyId As Integer? = Nothing            ' Whole number; Integer is big enough for the number of properties
 Dim propertyLocation As String = Nothing        ' Text (town, estate, street)
 Dim numberOfBedrooms As Integer? = Nothing      ' whole number
