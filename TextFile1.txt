@@ -1,13 +1,26 @@
-Dim intPropertyId As Integer = 101
-Dim strLocation As String = "Nyeri"
-Dim intBedrooms As Integer = 3
-Dim decRent As Decimal = 25000D
-Dim blnAvailable As Boolean = True
 
-' ---------- Viewings ----------
-Dim intViewingId As Integer = 1
-Dim intPropertyId As Integer = 101
-Dim strVisitorName As String = "Jane Wanjiru"
-Dim strVisitorPhone As String = "0712345678"
-Dim dtmViewingDate As Date = #12/10/2026 10:00:00 AM#
-Dim blnAttended As Boolean = False
+Dim propertyId As Integer? = Nothing            ' Whole number; Integer is big enough for the number of properties
+Dim propertyLocation As String = Nothing        ' Text (town, estate, street)
+Dim numberOfBedrooms As Integer? = Nothing      ' whole number
+Dim monthlyRentKes As Decimal? = Nothing        ' Decimal for money: exact, no rounding errors like Double
+Dim isAvailable As Boolean? = Nothing           ' Yes/no state: Boolean
+Dim viewingId As Integer? = Nothing             ' Whole-number identifier
+Dim viewingPropertyId As Integer? = Nothing     ' Same type as propertyId so the two can be linked
+Dim visitorFullName As String = Nothing         ' Text
+Dim visitorPhoneNumber As String = Nothing      ' String, not long integer: keeps the leading 0 (0712...), allows "+254"
+Dim viewingDateTime As Date? = Nothing          ' Date type holds both date and time and allows date comparisons
+Dim hasVisitorAttended As Boolean? = Nothing    ' Yes/no state: Boolean
+
+Dim tenantId As Integer? = Nothing              ' Whole-number identifier
+Dim tenantFullName As String = Nothing          ' Text
+Dim tenantPhoneNumber As String = Nothing       ' String: leading 0 and "+" would be lost in a number type
+Dim tenantNationalIdNumber As String = Nothing  ' String: an ID is a label
+Dim tenantEmail As String = Nothing             ' Text containing "@" 
+Dim leaseId As Integer? = Nothing               ' Whole-number identifier
+Dim leasePropertyId As Integer? = Nothing       ' Links the lease to a property (same type as propertyId)
+Dim leaseTenantId As Integer? = Nothing         ' Links the lease to a tenant (same type as tenantId)
+Dim leaseStartDate As Date? = Nothing           ' Date, so we can compare against today
+Dim leaseEndDate As Date? = Nothing             ' Date, so we can detect expiry
+Dim leaseMonthlyRentKes As Decimal? = Nothing   ' Decimal for money
+Dim depositAmountKes As Decimal? = Nothing      ' Decimal for money
+Dim leaseStatus As String = Nothing             ' Text: Active / Expired / Terminated
